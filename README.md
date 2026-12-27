@@ -2,13 +2,13 @@
 
 Retirez vos clés et disques USB sans risque depuis la barre de menu d’Ubuntu.
 
-![Menu](docs/img/menu.png)
+![Menu](img/menu.png)
 
-![Configuration](docs/img/configuration.png)
+![Configuration](img/configuration.png)
 
 ## Installation
 
-Téléchargez [le paquet](docs/usb-tray_1.0.0_all.deb), puis :
+Téléchargez [le paquet](usb-tray_1.0.0_all.deb), puis :
 
 `sudo apt install ./usb-tray_1.0.0_all.deb`
 
@@ -20,7 +20,7 @@ Téléchargez [le paquet](docs/usb-tray_1.0.0_all.deb), puis :
 - Icône visible seulement quand une clé est branchée
 ## Documentation
 
-- [Mode d’emploi (PDF)](docs/mode-emploi.pdf)
+- [Mode d’emploi (PDF)](mode-emploi.pdf)
 - [Conditions d’utilisation](TERMS.md)
 - [Confidentialité](PRIVACY.md)
 - [Licence MIT](LICENSE)
